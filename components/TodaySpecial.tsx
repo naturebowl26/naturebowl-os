@@ -1,7 +1,14 @@
+"use client";
+
+import { useCart } from "../context/CartContext";
+import { weeklyMenu } from "../data/weeklyMenu";
+
 export default function TodaySpecial() {
+  const { addToCart } = useCart();
+  const meal = weeklyMenu.find(item => item.id === 4);
   return (
     <section
-      id="signature"
+      id="featured"
       className="bg-white py-24"
     >
       <div className="max-w-7xl mx-auto px-8">
@@ -13,7 +20,7 @@ export default function TodaySpecial() {
           </p>
 
           <h2 className="text-5xl font-bold text-green-700 mt-4">
-            Today's Special
+            Featured Meal
           </h2>
 
           <p className="text-gray-500 mt-4 text-lg">
@@ -41,7 +48,7 @@ export default function TodaySpecial() {
           <div>
 
             <span className="inline-block bg-red-100 text-red-600 px-4 py-2 rounded-full font-semibold mb-6">
-              🔥 Limited Today
+              Thursday Menu
             </span>
 
             <h3 className="text-5xl font-bold text-green-700">
@@ -64,7 +71,7 @@ export default function TodaySpecial() {
                 RM10
               </span>
 
-              <button className="bg-green-600 hover:bg-green-700 hover:scale-105 transition duration-300 text-white px-8 py-4 rounded-xl text-lg font-semibold">
+              <button type="button" disabled={!meal} onClick={() => meal && addToCart({ id: meal.id, food: meal.food, price: meal.price, quantity: 1 })} className="bg-green-600 hover:bg-green-700 hover:scale-105 transition duration-300 text-white px-8 py-4 rounded-xl text-lg font-semibold">
                 Order Now
               </button>
 
