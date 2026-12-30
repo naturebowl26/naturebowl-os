@@ -21,8 +21,8 @@ export default function Footer() {
           <div className="mt-8">
 
             <a
-              href="https://wa.me/60123456789"
-              target="_blank"
+              href="https://wa.me/60198869631"
+              target="_blank" rel="noopener noreferrer"
               className="bg-white text-green-700 px-6 py-3 rounded-xl font-semibold inline-block hover:bg-green-100"
             >
               WhatsApp Order
@@ -68,9 +68,7 @@ export default function Footer() {
 
             <p>📍 Nature Bowl, Miri</p>
 
-            <p>📞 +60 12-345 6789</p>
-
-            <p>📧 hello@naturebowl.com</p>
+            <p>📞 +60 19-886 9631</p>
 
             <p>🚚 Delivery Available</p>
 
