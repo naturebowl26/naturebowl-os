@@ -1,4 +1,9 @@
+"use client";
+
+import { useCart } from "../context/CartContext";
+
 export default function Drinks() {
+  const { addToCart } = useCart();
   const drinks = [
     {
       name: "Lemon Pandan Selasih",
@@ -60,7 +65,7 @@ export default function Drinks() {
           {drinks.map((drink, index) => (
 
             <div
-              key={index}
+              key={201 + index}
               className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition duration-300"
             >
 
@@ -82,7 +87,7 @@ export default function Drinks() {
                   RM{drink.price}
                 </span>
 
-                <button className="bg-green-600 hover:bg-green-700 text-white px-5 py-2 rounded-xl">
+                <button type="button" onClick={() => addToCart({ id: 201 + index, food: drink.name, price: Number(drink.price), quantity: 1 })} className="bg-green-600 hover:bg-green-700 text-white px-5 py-2 rounded-xl">
                   Order
                 </button>
 

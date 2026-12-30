@@ -42,9 +42,9 @@ export default function Hero() {
 
             <div className="mt-12 flex gap-5 flex-wrap">
 
-              <button className="bg-green-600 hover:bg-green-700 hover:scale-105 transition duration-300 text-white px-10 py-4 rounded-xl text-lg font-semibold shadow-lg">
+              <a href="#weekly" className="bg-green-600 hover:bg-green-700 hover:scale-105 transition duration-300 text-white px-10 py-4 rounded-xl text-lg font-semibold shadow-lg">
                 Order Now
-              </button>
+              </a>
 
               <a
                 href="#weekly"
